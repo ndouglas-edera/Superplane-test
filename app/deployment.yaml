@@ -4,6 +4,7 @@ metadata:
   name: my-app
   annotations:
 spec:
+  runtimeClassName: edera
   containers:
     - name: my-app
       image: my-app:latest
