@@ -1,5 +1,5 @@
 # Superplane test
-Repository created purely for testing the Superplane integration with Edera
+Repository created purely for testing the **[Superplane integration](https://github.com/superplanehq/superplane)** with **Edera**
 
 ## Usage
 
